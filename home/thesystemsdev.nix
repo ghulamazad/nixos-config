@@ -7,6 +7,7 @@
   home.stateVersion = "26.11";
 
   programs.home-manager.enable = true;
+  services.hyprpolkitagent.enable = true;
 
   home.packages = with pkgs; [
     go
