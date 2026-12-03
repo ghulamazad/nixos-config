@@ -7,5 +7,6 @@
     ghostty
     nautilus
     rustup
+    quickshell
   ];
 }

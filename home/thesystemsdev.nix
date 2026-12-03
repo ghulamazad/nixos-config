@@ -75,4 +75,10 @@
       c = "clear";
     };
   };
+
+
+  xdg.configFile."quickshell" = {
+    source = ./quickshell;
+    recursive = true;
+  };
 }
