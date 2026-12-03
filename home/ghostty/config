@@ -1,0 +1,17 @@
+font-family = Iosevka Nerd Font
+font-size = 11
+
+theme = dark:Catppuccin Mocha,dark:Catppuccin Mocha
+
+window-padding-x = 12
+window-padding-y = 10
+window-padding-balance = true
+
+confirm-close-surface = true
+copy-on-select = false
+
+mouse-hide-while-typing = true
+clipboard-read = ask
+clipboard-write = allow
+
+shell-integration = detect

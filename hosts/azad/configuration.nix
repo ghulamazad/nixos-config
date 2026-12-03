@@ -2,10 +2,13 @@
 
 {
   imports = [
-    # ./hardware-configuration.nix
+    ./hardware-configuration.nix
 
     ../../modules/system/boot.nix
     ../../modules/system/base.nix
+    ../../modules/system/security.nix
+    ../../modules/system/storage.nix
+    ../../modules/system/shell.nix
     ../../modules/system/packages.nix
     ../../modules/system/networking.nix
     ../../modules/system/audio.nix

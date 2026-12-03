@@ -21,4 +21,10 @@
   ];
 
   system.stateVersion = "26.11";
+
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 30d";
+  };
 }
