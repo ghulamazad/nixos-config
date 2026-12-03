@@ -2,8 +2,9 @@
 
 {
   imports = [
-    ./hardware-configuration.nix
+    # ./hardware-configuration.nix
 
+    ../../modules/system/boot.nix
     ../../modules/system/base.nix
     ../../modules/system/packages.nix
     ../../modules/system/networking.nix
