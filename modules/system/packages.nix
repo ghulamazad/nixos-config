@@ -2,28 +2,40 @@
 
 {
   environment.systemPackages = with pkgs; [
+    # Development
     git
+    neovim
+    zed-editor
+    rustup
+    go
+    python3
+
+    # Terminal
+    ghostty
     tmux
     fzf
-    neovim
-    ghostty
-    nautilus
-    rustup
+
+    # Desktop
     quickshell
+    nautilus
     brave-origin
     brave
+
+    # Multimedia
     mpv
+
+    # Wayland utilities
     grim
     slurp
-    jq
     wl-clipboard
     libnotify
-    bluez
-    rfkill
     brightnessctl
-    coreutils
-    gnugrep
-    polkit
-    iputils
+
+    # Appearance
+    bibata-cursors
+
+    # Utils
+    jq
+    ripgrep
   ];
 }

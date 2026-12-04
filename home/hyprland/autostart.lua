@@ -1,9 +1,0 @@
--- autostart
---
--- No applications are started directly from Hyprland yet.
---
--- User services will be managed declaratively through Home Manager
--- and systemd, with UWSM managing the graphical session.
---
--- Add Quickshell, idle management, and other desktop services
--- only after their packages and service configurations are approved.

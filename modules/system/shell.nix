@@ -1,7 +1,10 @@
 { pkgs, ... }:
 
 {
-  programs.zsh.enable = true;
+  programs.zsh = {
+    enable = true;
+    enableCompletion = true;
+  };
 
   users.users.thesystemsdev.shell = pkgs.zsh;
 }
