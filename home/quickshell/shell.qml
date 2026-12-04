@@ -1,90 +1,40 @@
-import QtQuick
-import QtQuick.Layouts
+//@ pragma UseQApplication
+// Entry point of the Quickshell shell: wallpaper, top bar, the bar's dropdown
+// panels, launcher and notification popups. Nothing else. Hyprland does all window management;
+// If this process crashes, Hyprland keeps running, but the shell UI disappears.
+// Restart manually with: systemctl --user restart quickshell.service
+//
+// `UseQApplication` is required for the tray's native right-click menus.
 import Quickshell
-import "widgets"
+import Quickshell.Io
+import qs.launcher
+import qs.modules
+import qs.notifications
+import qs.services
 
 ShellRoot {
-    Variants {
-        model: Quickshell.screens
+    Wallpaper {}
+    Bar {}
+    Launcher {}
+    WifiPanel {}
+    BluetoothPanel {}
+    SoundPanel {}
+    DisplayPanel {}
+    SystemPanel {}
+    BatteryPanel {}
+    ClockPanel {}
+    NotificationPopups {}
 
-        PanelWindow {
-            required property var modelData
+    // `qs ipc call <target> <function>` is how the Hyprland keybindings in
+    // hypr/bindings.lua reach the shell. These names must match that file.
+    IpcHandler {
+        target: "launcher"
+        function toggle(): void { UIState.toggleLauncher("apps"); }
+        function power(): void { UIState.toggleLauncher("power"); }
+    }
 
-            screen: modelData
-
-            anchors {
-                top: true
-                left: true
-                right: true
-            }
-
-            implicitHeight: Theme.barHeight
-            color: Theme.background
-
-            Rectangle {
-                anchors {
-                    left: parent.left
-                    right: parent.right
-                    bottom: parent.bottom
-                }
-
-                height: 1
-                color: Theme.border
-            }
-
-            RowLayout {
-                anchors.fill: parent
-                anchors.leftMargin: 12
-                anchors.rightMargin: 12
-                spacing: 12
-
-                Text {
-                    text: "MODUS"
-                    color: Theme.sage
-
-                    font.family: Theme.fontFamily
-                    font.pixelSize: 12
-                    font.weight: Font.Bold
-                }
-
-                Rectangle {
-                    width: 1
-                    height: 16
-                    color: Theme.border
-                }
-
-                WorkspaceBar {}
-
-                Item {
-                    Layout.fillWidth: true
-                }
-
-                Text {
-                    id: clock
-
-                    color: Theme.textSecondary
-                    font.family: Theme.fontFamily
-                    font.pixelSize: 12
-
-                    Component.onCompleted: updateTime()
-
-                    function updateTime() {
-                        const now = new Date()
-                        clock.text = Qt.formatDateTime(
-                            now,
-                            "ddd dd MMM  HH:mm"
-                        )
-                    }
-
-                    Timer {
-                        interval: 1000
-                        repeat: true
-                        running: true
-
-                        onTriggered: clock.updateTime()
-                    }
-                }
-            }
-        }
+    IpcHandler {
+        target: "bar"
+        function toggle(): void { UIState.barVisible = !UIState.barVisible; }
     }
 }

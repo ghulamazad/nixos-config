@@ -1,3 +1,4 @@
+
 -- HJKL + arrow navigation
 
 local mainMod = "SUPER"
@@ -5,6 +6,11 @@ local mainMod = "SUPER"
 local terminal = "ghostty"
 local fileManager = "nautilus"
 local browser = "brave-origin"
+
+-- Call a function on a Quickshell IPC target.
+local function qs(target, fn)
+    return hl.dsp.exec_cmd("qs ipc call " .. target .. " " .. fn)
+end
 
 -------------------------------------------------------------------------------
 -- Applications
@@ -28,6 +34,28 @@ hl.bind(
 hl.bind(
     mainMod .. " + SHIFT + R",
     hl.dsp.reload_config()
+)
+
+-------------------------------------------------------------------------------
+-- Quickshell
+-------------------------------------------------------------------------------
+
+-- Application launcher.
+hl.bind(
+    mainMod .. " + Space",
+    qs("launcher", "toggle")
+)
+
+-- Power menu.
+hl.bind(
+    mainMod .. " + Escape",
+    qs("launcher", "power")
+)
+
+-- Toggle the Quickshell bar.
+hl.bind(
+    mainMod .. " + SHIFT + Space",
+    qs("bar", "toggle")
 )
 
 -------------------------------------------------------------------------------
@@ -163,9 +191,7 @@ hl.bind(
 -- ALT + TAB window cycling
 -------------------------------------------------------------------------------
 
--- A single callback is important:
--- both dispatchers must execute for one keypress.
-
+-- Both dispatchers must execute for one keypress.
 hl.bind("ALT + TAB", function()
     hl.dispatch(hl.dsp.window.cycle_next())
 
