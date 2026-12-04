@@ -1,4 +1,4 @@
--- MODUS autostart
+-- autostart
 --
 -- No applications are started directly from Hyprland yet.
 --

@@ -1,4 +1,4 @@
--- MODUS window rules
+-- window rules
 
 -- XWayland compatibility:
 -- prevent certain empty-class/title floating XWayland windows

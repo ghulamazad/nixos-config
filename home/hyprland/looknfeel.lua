@@ -1,4 +1,4 @@
--- MODUS visual configuration
+-- visual configuration
 -- Charcoal + muted sage
 
 hl.config({

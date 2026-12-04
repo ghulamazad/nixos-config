@@ -1,4 +1,4 @@
--- MODUS Hyprland configuration
+-- Hyprland configuration
 -- Hyprland 0.57.2
 --
 -- Hyprland owns window management.

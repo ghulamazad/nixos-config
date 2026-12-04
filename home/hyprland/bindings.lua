@@ -1,4 +1,3 @@
--- MODUS keybindings
 -- HJKL + arrow navigation
 
 local mainMod = "SUPER"
