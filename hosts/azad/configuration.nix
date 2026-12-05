@@ -15,6 +15,8 @@
     ../../modules/system/packages.nix
     ../../modules/system/networking.nix
     ../../modules/system/audio.nix
+    ../../modules/system/secure-boot.nix
+    ../../modules/system/encryption.nix
 
     ../../modules/desktop/fonts.nix
     ../../modules/desktop/appearance.nix
