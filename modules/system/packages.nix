@@ -19,7 +19,6 @@
     quickshell
     nautilus
     brave-origin
-    brave
 
     # Multimedia
     mpv

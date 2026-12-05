@@ -5,7 +5,7 @@
     nerd-fonts.iosevka
     noto-fonts
     noto-fonts-color-emoji
-    nerd-fonts.victor-mono    
+    # nerd-fonts.victor-mono
   ];
 
   fonts.fontconfig.defaultFonts = {
