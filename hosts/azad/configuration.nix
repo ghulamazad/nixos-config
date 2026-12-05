@@ -8,6 +8,7 @@
     ../../modules/system/base.nix
     ../../modules/system/security.nix
     ../../modules/system/storage.nix
+    ../../modules/system/memory.nix
     ../../modules/system/graphics.nix
     ../../modules/system/shell.nix
     ../../modules/system/packages.nix
