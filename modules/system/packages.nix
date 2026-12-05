@@ -19,6 +19,7 @@
     quickshell
     nautilus
     brave-origin
+    firefox
 
     # Multimedia
     mpv
@@ -38,5 +39,7 @@
     jq
     ripgrep
     btop
+    feh
+    ffmpeg
   ];
 }
