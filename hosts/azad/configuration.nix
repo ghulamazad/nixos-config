@@ -22,7 +22,6 @@
     ../../modules/desktop/appearance.nix
     ../../modules/desktop/portals.nix
     ../../modules/desktop/polkit.nix
-
     ../../modules/desktop/hyprland.nix
     ../../modules/desktop/quickshell.nix
     ../../modules/desktop/login.nix
