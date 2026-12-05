@@ -11,6 +11,7 @@
     ../../modules/system/memory.nix
     ../../modules/system/graphics.nix
     ../../modules/system/shell.nix
+    ../../modules/system/power.nix
     ../../modules/system/packages.nix
     ../../modules/system/networking.nix
     ../../modules/system/audio.nix
