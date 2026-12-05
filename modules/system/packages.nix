@@ -32,7 +32,8 @@
     brightnessctl
 
     # Appearance
-    bibata-cursors
+    papirus-icon-theme
+    capitaine-cursors
 
     # Utils
     jq

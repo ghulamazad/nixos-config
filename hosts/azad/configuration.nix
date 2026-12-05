@@ -15,6 +15,7 @@
     ../../modules/system/audio.nix
 
     ../../modules/desktop/fonts.nix
+    ../../modules/desktop/appearance.nix
     ../../modules/desktop/portals.nix
     ../../modules/desktop/polkit.nix
 
