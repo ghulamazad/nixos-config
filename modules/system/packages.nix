@@ -37,5 +37,6 @@
     # Utils
     jq
     ripgrep
+    btop
   ];
 }
